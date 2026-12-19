@@ -1,0 +1,18 @@
+BHMS_v1/
+├── data/                    <- text files, created at first run
+│   ├── rooms.txt
+│   └── tenants.txt
+└── src/
+    ├── Main.java
+    ├── model/
+    │   ├── Billable.java        (interface)
+    │   ├── Person.java          (abstract class)
+    │   ├── Tenant.java
+    │   ├── Room.java            (abstract class)
+    │   ├── SingleRoom.java
+    │   ├── SharedRoom.java
+    │   └── BoardingHouse.java   (business logic)
+    ├── storage/
+    │   └── FileManager.java
+    └── gui/
+        └── MainFrame.java
