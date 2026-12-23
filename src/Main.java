@@ -1,4 +1,4 @@
-package BHMS_v1;
+package BHMS_v1.src;
 
 import gui.Start;
 
